@@ -1,14 +1,13 @@
 # 🍽️ Food Calorie Analyzer
 
-> Snap a photo of your meal and get its calories. Flutter client for an AI food-recognition model.
+> Photograph a piece of fruit and get its estimated weight and calories. Flutter client for a food-detection API.
 
-## Features
-- Pick a meal photo from the camera or gallery
-- Sends it to a food-detection model (see [food-model-](https://github.com/ahmedmostafa147/food-model-))
-- Shows detected foods and estimated calories
-- Onboarding, splash and bottom-nav flow with go_router
+## What it does
+- Take a photo or pick one from the gallery
+- Uploads it to the detection API and shows the calories, weight and volume it returns
+- Short onboarding: age, weight and profile
 
-## Tech
+## Built with
 Flutter · go_router · image_picker · ScreenUtil
 
 ## Run it
@@ -16,6 +15,8 @@ Flutter · go_router · image_picker · ScreenUtil
 flutter pub get
 flutter run
 ```
+
+The API code is in [food-model-](https://github.com/ahmedmostafa147/food-model-). To try the app, run that API and set its address in `lib/presentation/scanning/scanning_screen.dart`.
 
 ---
 Built by [Ahmed Mostafa](https://github.com/ahmedmostafa147)
