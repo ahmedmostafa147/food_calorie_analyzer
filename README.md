@@ -16,7 +16,7 @@ flutter pub get
 flutter run
 ```
 
-The API code is in [food-model-](https://github.com/ahmedmostafa147/food-model-). To try the app, run that API and set its address in `lib/presentation/scanning/scanning_screen.dart`.
+The API code is in [fruit-calorie-api](https://github.com/ahmedmostafa147/fruit-calorie-api). To try the app, run that API and set its address in `lib/presentation/scanning/scanning_screen.dart`.
 
 ---
 Built by [Ahmed Mustafa](https://github.com/ahmedmostafa147)
