@@ -19,4 +19,4 @@ flutter run
 The API code is in [food-model-](https://github.com/ahmedmostafa147/food-model-). To try the app, run that API and set its address in `lib/presentation/scanning/scanning_screen.dart`.
 
 ---
-Built by [Ahmed Mostafa](https://github.com/ahmedmostafa147)
+Built by [Ahmed Mustafa](https://github.com/ahmedmostafa147)
